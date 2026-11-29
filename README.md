@@ -107,16 +107,6 @@ I enjoy exploring technology, learning how intelligent systems work, and transfo
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tvllm2617&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" width="100%" alt="GitHub Profile Trophies" />
-
-</div>
-
----
-
 ## 📦 Repository Overview
 
 <div align="center">
