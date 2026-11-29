@@ -97,11 +97,11 @@ I enjoy exploring technology, learning how intelligent systems work, and transfo
 
 ---
 
-## 📈 Contribution Activity Graph
+## 📈 Contribution Calendar
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tvllm2617&bg_color=0D1117&color=00D9FF&line=8A2BE2&point=FFFFFF&area=true&area_color=0B3B5A&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+<img src="https://ghchart.rshah.org/00D9FF/tvllm2617" alt="Tauqeer's GitHub Contribution Calendar" width="100%" />
 
 </div>
 
