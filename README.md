@@ -1,62 +1,234 @@
-<h1 align="center">Hi 👋, I'm Tauqeer</h1>
-<h3 align="center">An AI & Machine Learning developer building my skills through hands-on projects</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tvllm2617&label=Profile%20views&color=0e75b6&style=flat" alt="tvllm2617" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tvllm2617" alt="tvllm2617" /></a> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3B5A,100:00D9FF&height=200&section=header&text=Tauqeer%20Hassan&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python&descAlignY=58&descSize=18" width="100%" />
 
-<p align="left"> <a href="https://twitter.com/_tvllm" target="blank"><img src="https://img.shields.io/twitter/follow/_tvllm?logo=twitter&style=for-the-badge" alt="_tvllm" /></a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Student;Python+Developer+in+Progress;Learning+%7C+Building+%7C+Improving;Turning+Curiosity+Into+Real-World+Skills" alt="Typing animation" />
 
-- 🔭 I’m currently working on **AI & Machine Learning projects**
+<br/>
 
-- 🌱 I’m currently learning **Python, Machine Learning, AI, Data Science & Git**
+<a href="https://github.com/tvllm2617">
+<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
+</a>
+<a href="https://github.com/tvllm2617?tab=followers">
+<img src="https://img.shields.io/github/followers/tvllm2617?style=for-the-badge&logo=github&color=8A2BE2&label=FOLLOWERS" />
+</a>
+<a href="https://github.com/tvllm2617?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-My%20Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-- 👨‍💻 All of my projects are available at [https://github.com/tvllm2617](https://github.com/tvllm2617)
+</div>
 
-- 📝 I regularly write articles on [AI, technology & my learning journey](AI, technology & my learning journey)
+---
 
-- 💬 Ask me about **Python, AI/ML, technology & my learning journey**
+## 👨‍💻 About Me
 
-- 📫 How to reach me **hassantauqeer258@gmail.com**
+I'm an aspiring **AI & Machine Learning developer** currently pursuing my Bachelor's degree in Artificial Intelligence and Machine Learning.
 
-- 📄 Know about my experiences [www.linkedin.com/in/tvllm](www.linkedin.com/in/tvllm)
+I enjoy exploring technology, learning how intelligent systems work, and transforming what I learn into practical projects. I'm currently building my foundation in programming and AI through consistent hands-on practice.
 
-- ⚡ Fun fact **I'm turning my curiosity about AI into real-world skills**
+- 🎓 Bachelor's student in **Artificial Intelligence & Machine Learning**
+- 🤖 Interested in **Artificial Intelligence, Machine Learning & Data Science**
+- 🐍 Currently developing my **Python** programming skills
+- 🔨 Learning through practical projects and experimentation
+- 🌱 Constantly working to improve my technical abilities
+- 🎯 My goal is to become a skilled AI/ML developer and build meaningful solutions
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://dev.to/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://twitter.com/_tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_tvllm" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/33331908" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="33331908" height="30" width="40" /></a>
-<a href="https://codesandbox.com/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://kaggle.com/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://fb.com/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://instagram.com/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://dribbble.com/tauqeer-hassan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="tauqeer-hassan" height="30" width="40" /></a>
-<a href="https://www.behance.net/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://hashnode.com/@tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@tvllm" height="30" width="40" /></a>
-<a href="https://medium.com/@tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@tvllm" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/tvllm" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/hassantauqeer258" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="hassantauqeer258" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/tvllm2617" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="tvllm2617" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/tvllm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="tvllm" height="30" width="40" /></a>
-<a href="https://discord.gg/Q2EDSF2hK" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Q2EDSF2hK" height="30" width="40" /></a>
-</p>
+## 🧭 My Current Focus
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<div align="center">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tvllm2617&show_icons=true&locale=en&layout=compact" alt="tvllm2617" /></p>
+| Area | Focus |
+|---|---|
+| 🐍 Python | Programming fundamentals & problem-solving |
+| 🤖 Artificial Intelligence | Understanding AI concepts |
+| 🧠 Machine Learning | Learning ML fundamentals |
+| 📊 Data Science | Exploring data and analytical workflows |
+| 🔧 Git & GitHub | Version control and project development |
+| 💡 Projects | Turning learning into practical work |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tvllm2617&show_icons=true&locale=en" alt="tvllm2617" /></p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tvllm2617&" alt="tvllm2617" /></p>
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,html,css" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+
+### Currently Exploring
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-Exploring-00D9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Machine%20Learning-Learning-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Science-Learning-00C853?style=for-the-badge" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://gitshine.com/stats/tvllm2617">
+<img src="https://gitshine.com/card/tvllm2617?theme=tokyonight" alt="GitHub Analytics Dashboard" width="100%" />
+</a>
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=tvllm2617&theme=tokyonight&hide_border=true&border_radius=10" width="100%" alt="GitHub Contribution Streak" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tvllm2617&bg_color=0D1117&color=00D9FF&line=8A2BE2&point=FFFFFF&area=true&area_color=0B3B5A&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=tvllm2617&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" width="100%" alt="GitHub Profile Trophies" />
+
+</div>
+
+---
+
+## 📦 Repository Overview
+
+<div align="center">
+
+<a href="https://github.com/tvllm2617?tab=repositories">
+<img src="https://img.shields.io/badge/View-All%20Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/tvllm2617">
+<img src="https://img.shields.io/badge/Profile-tvllm2617-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+### 🔭 Projects I'm Building
+
+</div>
+
+> 📌 This section will showcase my best projects as I continue building my portfolio.
+
+<!--
+When you have projects, add them here.
+
+Example:
+
+### Project Name
+Short description of the project.
+
+- 🛠️ Built with: Python, ...
+- 💡 What it does: ...
+- 🔗 [View Repository](REPOSITORY_URL)
+-->
+
+<div align="center">
+
+<a href="https://github.com/tvllm2617?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Projects-View%20Repositories-00D9FF?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+## 🌱 My Learning Journey
+
+<div align="center">
+
+```mermaid
+flowchart TD
+    A[Curiosity 💡] --> B[Learning 📚]
+    B --> C[Experimenting 🧪]
+    C --> D[Building Projects 💻]
+    D --> E[Making Mistakes 🔄]
+    E --> F[Improving 📈]
+    F --> G[Building Better Solutions 🚀]
+```
+
+</div>
+
+---
+
+## 🎯 Goals
+
+- [ ] Strengthen Python programming
+- [ ] Build more practical projects
+- [ ] Learn Machine Learning fundamentals
+- [ ] Explore Data Science
+- [ ] Develop AI-powered applications
+- [ ] Improve problem-solving skills
+- [ ] Build a strong GitHub portfolio
+- [ ] Contribute to open-source projects
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/tvllm/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:hassantauqeer258@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/tvllm2617">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://twitter.com/_tvllm">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 Developer Mindset
+
+> *"The journey of a thousand lines of code begins with one line."*
+
+**Learning every day. Building step by step. Improving continuously.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3B5A,100:00D9FF&height=120&section=footer" width="100%" />
+
+</div>
