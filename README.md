@@ -119,9 +119,7 @@ I enjoy exploring technology, learning how intelligent systems work, and transfo
 
 <div align="center">
 
-<a href="https://gitshine.com/stats/tvllm2617">
-<img src="https://gitshine.com/card/tvllm2617?theme=tokyo-night" width="100%" alt="GitHub contribution activity, streaks, stars and languages" />
-</a>
+<img src="assets/contribution-graph.svg" width="100%" alt="Tauqeer's GitHub Contribution Graph" />
 
 </div>
 
