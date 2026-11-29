@@ -1,28 +1,27 @@
 
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,50:10251B,100:244B36&height=220&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=B5D8C0&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,45:123820,100:236B3B&height=220&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=C8FACC&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=17&duration=3200&pause=1200&color=78A88A&center=true&vCenter=true&width=850&height=90&lines=root%40tauqeer%3A~%24+whoami;AI+%26+Machine+Learning+Developer+in+progress;root%40tauqeer%3A~%24+learning+python+--continue;Building.+Debugging.+Evolving.;root%40tauqeer%3A~%24+system+ready+_" alt="Terminal typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&weight=500&size=30&duration=2200&pause=900&color=8DFF9B&center=true&vCenter=true&width=850&height=90&lines=%3E+root%40tauqeer%3A~%24+whoami;%3E+AI+%26+MACHINE+LEARNING+DEVELOPER;%3E+python+--learning+--building;%3E+ACCESSING+THE+FUTURE...;%3E+SYSTEM+READY+_" alt="Hacker terminal animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-78A88A?style=for-the-badge&labelColor=080B09&logo=terminal&logoColor=78A88A" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-78A88A?style=for-the-badge&labelColor=080B09&logo=python&logoColor=78A88A" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8DFF9B?style=for-the-badge&labelColor=050807&logo=terminal&logoColor=8DFF9B" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-45D483?style=for-the-badge&labelColor=050807&logo=python&logoColor=45D483" />
 
 <br/><br/>
 
 <a href="https://github.com/tvllm2617">
-<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=78A88A&style=for-the-badge&labelColor=080B09" />
+<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=8DFF9B&style=for-the-badge&labelColor=050807" />
 </a>
 
 <a href="https://github.com/tvllm2617?tab=followers">
-<img src="https://img.shields.io/github/followers/tvllm2617?label=FOLLOWERS&style=for-the-badge&color=78A88A&labelColor=080B09&logo=github&logoColor=78A88A" />
+<img src="https://img.shields.io/github/followers/tvllm2617?label=FOLLOWERS&style=for-the-badge&color=45D483&labelColor=050807&logo=github&logoColor=45D483" />
 </a>
 
 <a href="https://github.com/tvllm2617?tab=repositories">
-<img src="https://img.shields.io/badge/ACCESS-MY%20REPOSITORIES-78A88A?style=for-the-badge&labelColor=080B09&logo=github&logoColor=78A88A" />
+<img src="https://img.shields.io/badge/ACCESS-MY%20REPOSITORIES-8DFF9B?style=for-the-badge&labelColor=050807&logo=github&logoColor=8DFF9B" />
 </a>
 
 </div>
