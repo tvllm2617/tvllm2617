@@ -1,4 +1,5 @@
 
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,45:123820,100:236B3B&height=220&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=C8FACC&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=twinkling" width="100%" />
@@ -104,11 +105,23 @@ I enjoy exploring technology, learning how intelligent systems work, and transfo
 
 ---
 
-## 📈 Contribution Calendar
+
+## 📅 Contribution Calendar
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00D9FF/tvllm2617" alt="Tauqeer's GitHub Contribution Calendar" width="100%" />
+<img src="https://ghchart.rshah.org/7DCFFF/tvllm2617" alt="Tauqeer's GitHub Contribution Calendar" width="100%" />
+
+</div>
+
+---
+
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github.pumbas.net/api/contributions/tvllm2617?colour=7DCFFF&bgColour=0D1117&dotColour=BB9AF7&days=365&borderRadius=8" alt="Tauqeer's GitHub contribution activity graph" width="100%" />
 
 </div>
 
