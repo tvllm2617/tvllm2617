@@ -1,28 +1,27 @@
 
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,45:123820,100:236B3B&height=220&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=C8FACC&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B2E,70:263B65,100:3B2D65&height=230&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&weight=500&size=30&duration=2200&pause=900&color=8DFF9B&center=true&vCenter=true&width=850&height=90&lines=%3E+root%40tauqeer%3A~%24+whoami;%3E+AI+%26+MACHINE+LEARNING+DEVELOPER;%3E+python+--learning+--building;%3E+ACCESSING+THE+FUTURE...;%3E+SYSTEM+READY+_" alt="Hacker terminal animation" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&weight=500&size=32&duration=2200&pause=900&color=7DCFFF&center=true&vCenter=true&width=850&height=90&lines=%3E+root%40tauqeer%3A~%24+whoami;%3E+AI+%26+MACHINE+LEARNING+DEVELOPER;%3E+python+--learning+--building;%3E+ACCESSING+THE+FUTURE...;%3E+SYSTEM+READY+_" alt="Hacker terminal animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8DFF9B?style=for-the-badge&labelColor=050807&logo=terminal&logoColor=8DFF9B" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-45D483?style=for-the-badge&labelColor=050807&logo=python&logoColor=45D483" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-7DCFFF?style=for-the-badge&labelColor=0D1117&logo=terminal&logoColor=7DCFFF" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-BB9AF7?style=for-the-badge&labelColor=0D1117&logo=python&logoColor=BB9AF7" />
 
 <br/><br/>
 
 <a href="https://github.com/tvllm2617">
-<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=8DFF9B&style=for-the-badge&labelColor=050807" />
+<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=7DCFFF&style=for-the-badge&labelColor=0D1117" />
 </a>
 
 <a href="https://github.com/tvllm2617?tab=followers">
-<img src="https://img.shields.io/github/followers/tvllm2617?label=FOLLOWERS&style=for-the-badge&color=45D483&labelColor=050807&logo=github&logoColor=45D483" />
+<img src="https://img.shields.io/github/followers/tvllm2617?label=FOLLOWERS&style=for-the-badge&color=BB9AF7&labelColor=0D1117&logo=github&logoColor=BB9AF7" />
 </a>
 
 <a href="https://github.com/tvllm2617?tab=repositories">
-<img src="https://img.shields.io/badge/ACCESS-MY%20REPOSITORIES-8DFF9B?style=for-the-badge&labelColor=050807&logo=github&logoColor=8DFF9B" />
+<img src="https://img.shields.io/badge/ACCESS-MY%20REPOSITORIES-7AA2F7?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=7AA2F7" />
 </a>
 
 </div>
@@ -116,12 +115,11 @@ I enjoy exploring technology, learning how intelligent systems work, and transfo
 
 ---
 
-
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github.pumbas.net/api/contributions/tvllm2617?colour=7DCFFF&bgColour=0D1117&dotColour=BB9AF7&days=365&borderRadius=8" alt="Tauqeer's GitHub contribution activity graph" width="100%" />
+<img src="https://ghchart.rshah.org/7DCFFF/tvllm2617" alt="Tauqeer's GitHub Contribution Calendar" width="100%" />
 
 </div>
 
