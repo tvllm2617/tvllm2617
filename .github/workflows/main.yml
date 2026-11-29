@@ -1,3 +1,4 @@
+
 name: Generate Contribution Graph
 
 on:
@@ -26,7 +27,8 @@ jobs:
           python - <<'PY'
           import json
           import urllib.request
-          import datetime
+          import os
+          import calendar
 
           query = """
           query {
@@ -51,7 +53,7 @@ jobs:
               "https://api.github.com/graphql",
               data=json.dumps({"query": query}).encode(),
               headers={
-                  "Authorization": "Bearer " + __import__("os").environ["GH_TOKEN"],
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
                   "Content-Type": "application/json"
               }
           )
@@ -59,13 +61,14 @@ jobs:
           with urllib.request.urlopen(request) as response:
               data = json.loads(response.read())
 
-          calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-          weeks = calendar["weeks"]
+          calendar_data = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          weeks = calendar_data["weeks"]
+          total = calendar_data["totalContributions"]
 
           colors = {
-              "NONE": "#161B22",
-              "FIRST_QUARTILE": "#263B65",
-              "SECOND_QUARTILE": "#3D5A96",
+              "NONE": "#1A1B26",
+              "FIRST_QUARTILE": "#394B70",
+              "SECOND_QUARTILE": "#5477B8",
               "THIRD_QUARTILE": "#7AA2F7",
               "FOURTH_QUARTILE": "#BB9AF7"
           }
@@ -73,55 +76,108 @@ jobs:
           cell = 13
           gap = 3
           left = 40
-          top = 35
+          top = 55
+          week_width = cell + gap
 
-          width = left + len(weeks) * (cell + gap) + 20
-          height = 190
+          width = left + len(weeks) * week_width + 20
+          height = 205
 
           svg = [
               f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
-              '<rect width="100%" height="100%" rx="10" fill="#0D1117"/>',
-              '<text x="20" y="22" fill="#C0CAF5" font-family="monospace" font-size="13">CONTRIBUTION ACTIVITY</text>'
+              '<rect width="100%" height="100%" rx="12" fill="#0D1117"/>',
+              '<text x="20" y="25" fill="#7AA2F7" font-family="monospace" font-size="14" font-weight="bold">// CONTRIBUTION MATRIX</text>',
+              '<text x="20" y="42" fill="#565F89" font-family="monospace" font-size="10">ACTIVITY OVER THE LAST YEAR</text>'
           ]
 
-          days = ["Mon", "Wed", "Fri"]
-
-          for row, day in [(0, "Mon"), (2, "Wed"), (4, "Fri")]:
-              y = top + row * (cell + gap) + 10
-              svg.append(
-                  f'<text x="8" y="{y}" fill="#7AA2F7" font-family="monospace" font-size="10">{day}</text>'
-              )
+          # Month labels
+          previous_month = None
 
           for week_index, week in enumerate(weeks):
-              x = left + week_index * (cell + gap)
+              dates = [day["date"] for day in week["contributionDays"]]
+              first_date = dates[0]
+
+              month = int(first_date[5:7])
+
+              if month != previous_month:
+                  x = left + week_index * week_width
+                  month_name = calendar.month_abbr[month]
+
+                  svg.append(
+                      f'<text x="{x}" y="52" fill="#A9B1D6" '
+                      f'font-family="monospace" font-size="10">{month_name}</text>'
+                  )
+
+                  previous_month = month
+
+          # Weekday labels
+          for row, day in [(0, "Mon"), (2, "Wed"), (4, "Fri")]:
+              y = top + row * week_width + 10
+              svg.append(
+                  f'<text x="8" y="{y}" fill="#7AA2F7" '
+                  f'font-family="monospace" font-size="10">{day}</text>'
+              )
+
+          # Contribution cells
+          for week_index, week in enumerate(weeks):
+              x = left + week_index * week_width
 
               for day_index, day in enumerate(week["contributionDays"]):
-                  y = top + day_index * (cell + gap)
+                  y = top + day_index * week_width
                   level = day["contributionLevel"]
                   color = colors.get(level, colors["NONE"])
 
                   svg.append(
-                      f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{color}">'
+                      f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" '
+                      f'rx="3" fill="{color}">'
                       f'<title>{day["date"]}: {day["contributionCount"]} contributions</title>'
                       f'</rect>'
                   )
 
-          total = calendar["totalContributions"]
+          # Total contributions
+          svg.append(
+              f'<text x="20" y="{height - 35}" fill="#7DCFFF" '
+              f'font-family="monospace" font-size="12">'
+              f'{total} contributions in the last year</text>'
+          )
+
+          # Color legend
+          legend_y = height - 22
+          legend_x = width - 155
 
           svg.append(
-              f'<text x="20" y="{height - 15}" fill="#7DCFFF" font-family="monospace" font-size="12">'
-              f'{total} contributions in the last year</text>'
+              f'<text x="{legend_x - 45}" y="{legend_y + 10}" fill="#565F89" '
+              f'font-family="monospace" font-size="10">LESS</text>'
+          )
+
+          legend_levels = [
+              "#1A1B26",
+              "#394B70",
+              "#5477B8",
+              "#7AA2F7",
+              "#BB9AF7"
+          ]
+
+          for index, color in enumerate(legend_levels):
+              x = legend_x + index * 18
+              svg.append(
+                  f'<rect x="{x}" y="{legend_y}" width="12" height="12" '
+                  f'rx="3" fill="{color}"/>'
+              )
+
+          svg.append(
+              f'<text x="{legend_x + 95}" y="{legend_y + 10}" fill="#565F89" '
+              f'font-family="monospace" font-size="10">MORE</text>'
           )
 
           svg.append('</svg>')
 
-          import os
           os.makedirs("assets", exist_ok=True)
 
           with open("assets/contribution-graph.svg", "w", encoding="utf-8") as file:
               file.write("\n".join(svg))
 
           print("Contribution graph generated successfully.")
+
           PY
 
       - name: Commit updated graph
