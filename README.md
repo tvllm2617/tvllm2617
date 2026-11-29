@@ -1,20 +1,27 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3B5A,100:00D9FF&height=200&section=header&text=Tauqeer%20Hassan&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=220&section=header&text=TAUQEER%20HASSAN&fontSize=48&fontColor=00FF41&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=17&descAlignY=58&animation=twinkling&stroke=00FF41&strokeWidth=1" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Student;Python+Developer+in+Progress;Learning+%7C+Building+%7C+Improving;Turning+Curiosity+Into+Real-World+Skills" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=800&height=60&lines=%3E+INITIALIZING+AI+DEVELOPER...;%3E+LEARNING+PYTHON+%26+MACHINE+LEARNING;%3E+BUILDING+%7C+DEBUGGING+%7C+EVOLVING;%3E+ACCESSING+THE+FUTURE...;%3E+SYSTEM+READY+%E2%96%B6" alt="Hacker style typing animation" />
 
 <br/>
 
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00FF41?style=for-the-badge&labelColor=000000&logo=terminal&logoColor=00FF41" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-00FF41?style=for-the-badge&labelColor=000000&logo=python&logoColor=00FF41" />
+
+<br/><br/>
+
 <a href="https://github.com/tvllm2617">
-<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=tvllm2617&label=PROFILE+VIEWS&color=00FF41&style=for-the-badge&labelColor=000000" />
 </a>
+
 <a href="https://github.com/tvllm2617?tab=followers">
-<img src="https://img.shields.io/github/followers/tvllm2617?style=for-the-badge&logo=github&color=8A2BE2&label=FOLLOWERS" />
+<img src="https://img.shields.io/github/followers/tvllm2617?label=FOLLOWERS&style=for-the-badge&color=00FF41&labelColor=000000&logo=github&logoColor=00FF41" />
 </a>
+
 <a href="https://github.com/tvllm2617?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My%20Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/ACCESS-MY%20REPOSITORIES-00FF41?style=for-the-badge&labelColor=000000&logo=github&logoColor=00FF41" />
 </a>
 
 </div>
