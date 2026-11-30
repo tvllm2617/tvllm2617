@@ -3,7 +3,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B2E,70:263B65,100:3B2D65&height=230&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=38&duration=2500&pause=1000&color=7DCFFF&center=true&vCenter=true&width=850&height=90&lines=%3E+TAUQEER+HASSAN;%3E+AI+%26+MACHINE+LEARNING;%3E+SYSTEM+DEVELOPER" alt="Hacker-style animated name" />
+<h1 align="center">
+  <code>root@TAUQEER:~$ WHOAMI</code>
+</h1>
+<p align="center">
+  <code>TAUQEER HASSAN | AI & MACHINE LEARNING</code>
+</p>
 
 <br/>
 
