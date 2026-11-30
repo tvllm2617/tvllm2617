@@ -2,8 +2,8 @@
 <div align="center">
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:161B2E,70:263B65,100:3B2D65&height=230&section=header&text=TAUQEER%20HASSAN&fontSize=44&fontColor=C0CAF5&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
-</div>
+
+ <img src="https://readme-typing-svg.demolab.com?font=VT323&size=36&duration=1800&pause=700&color=7DCFFF&center=true&vCenter=true&width=850&height=90&lines=%3E+INITIALIZING+SYSTEM...;%3E+ACCESSING+USER+DATABASE...;%3E+TAUQEER+HASSAN;%3E+ACCESS+GRANTED" alt="Hacker system loading animation" />
 
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=45&duration=2000&pause=800&color=7DCFFF&center=true&vCenter=true&width=850&height=90&lines=TAUQEER+HASSAN;ROOT%40TAUQEER;ACCESSING+THE+FUTURE" alt="Hacker-style animated name" />
 
